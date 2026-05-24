@@ -1,0 +1,4 @@
+applicant_id,loan_amount,annual_income,employment_length,home_ownership,dti_ratio,loan_purpose,fico_score,credit_history_years,state
+APP-001,10000,65000,10+ years,MORTGAGE,15,debt_consolidation,690,6,CA
+APP-002,24000,48000,< 1 year,RENT,34,debt_consolidation,640,1,TX
+APP-003,7500,92000,5 years,OWN,9,credit_card,735,10,NY

@@ -1,0 +1,116 @@
+{
+  "Logistic Regression": {
+    "threshold": 0.48999999999999977,
+    "accuracy": 0.5846,
+    "precision": 0.27449653952229797,
+    "recall": 0.6636054849666625,
+    "f1": 0.38835308841934774,
+    "roc_auc": 0.6598335016914384,
+    "confusion_matrix": [
+      [
+        18109,
+        13942
+      ],
+      [
+        2674,
+        5275
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n Non-default       0.87      0.57      0.69     32051\n     Default       0.27      0.66      0.39      7949\n\n    accuracy                           0.58     40000\n   macro avg       0.57      0.61      0.54     40000\nweighted avg       0.75      0.58      0.63     40000\n",
+    "default_threshold_metrics": {
+      "threshold": 0.5,
+      "accuracy": 0.601025,
+      "precision": 0.27894911138094713,
+      "recall": 0.6358032456912819,
+      "f1": 0.3877699773660183,
+      "roc_auc": 0.6598335016914384,
+      "confusion_matrix": [
+        [
+          18987,
+          13064
+        ],
+        [
+          2895,
+          5054
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n Non-default       0.87      0.59      0.70     32051\n     Default       0.28      0.64      0.39      7949\n\n    accuracy                           0.60     40000\n   macro avg       0.57      0.61      0.55     40000\nweighted avg       0.75      0.60      0.64     40000\n"
+    }
+  },
+  "Random Forest": {
+    "threshold": 0.48999999999999977,
+    "accuracy": 0.588225,
+    "precision": 0.27583122895622897,
+    "recall": 0.6595798213611775,
+    "f1": 0.388989872760322,
+    "roc_auc": 0.6599936322237472,
+    "confusion_matrix": [
+      [
+        18286,
+        13765
+      ],
+      [
+        2706,
+        5243
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n Non-default       0.87      0.57      0.69     32051\n     Default       0.28      0.66      0.39      7949\n\n    accuracy                           0.59     40000\n   macro avg       0.57      0.62      0.54     40000\nweighted avg       0.75      0.59      0.63     40000\n",
+    "default_threshold_metrics": {
+      "threshold": 0.5,
+      "accuracy": 0.6133,
+      "precision": 0.28315164099901946,
+      "recall": 0.6175619574789282,
+      "f1": 0.38827809855255874,
+      "roc_auc": 0.6599936322237472,
+      "confusion_matrix": [
+        [
+          19623,
+          12428
+        ],
+        [
+          3040,
+          4909
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n Non-default       0.87      0.61      0.72     32051\n     Default       0.28      0.62      0.39      7949\n\n    accuracy                           0.61     40000\n   macro avg       0.57      0.61      0.55     40000\nweighted avg       0.75      0.61      0.65     40000\n"
+    }
+  },
+  "Gradient Boosting": {
+    "threshold": 0.5099999999999998,
+    "accuracy": 0.6345,
+    "precision": 0.2964048098638833,
+    "recall": 0.6108944521323437,
+    "f1": 0.39914515863882954,
+    "roc_auc": 0.6728122919143533,
+    "confusion_matrix": [
+      [
+        20524,
+        11527
+      ],
+      [
+        3093,
+        4856
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n Non-default       0.87      0.64      0.74     32051\n     Default       0.30      0.61      0.40      7949\n\n    accuracy                           0.63     40000\n   macro avg       0.58      0.63      0.57     40000\nweighted avg       0.76      0.63      0.67     40000\n",
+    "default_threshold_metrics": {
+      "threshold": 0.5,
+      "accuracy": 0.620175,
+      "precision": 0.29075678798382437,
+      "recall": 0.6331614039501824,
+      "f1": 0.39851142167148346,
+      "roc_auc": 0.6728122919143533,
+      "confusion_matrix": [
+        [
+          19774,
+          12277
+        ],
+        [
+          2916,
+          5033
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n Non-default       0.87      0.62      0.72     32051\n     Default       0.29      0.63      0.40      7949\n\n    accuracy                           0.62     40000\n   macro avg       0.58      0.63      0.56     40000\nweighted avg       0.76      0.62      0.66     40000\n"
+    }
+  }
+}
